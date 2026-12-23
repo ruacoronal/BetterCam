@@ -1,0 +1,15 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: "Steps, what you expected and what you got. A screenshot or sample photo helps." }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Device and Android version, placeholder: "Pixel 8, Android 16" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: BetterCam version, placeholder: "1.0.0 (Settings, About)" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Log, description: "Optional: adb logcat lines around the problem", render: text }

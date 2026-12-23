@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="selfie" android:icon="@drawable/ic_shortcut_selfie" android:shortcutShortLabel="@string/shortcut_selfie">
+        <intent android:action="com.bettercam.app.SELFIE" android:targetPackage="com.bettercam.app" android:targetClass="com.bettercam.app.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="video" android:icon="@drawable/ic_shortcut_video" android:shortcutShortLabel="@string/mode_video">
+        <intent android:action="com.bettercam.app.VIDEO" android:targetPackage="com.bettercam.app" android:targetClass="com.bettercam.app.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="pro" android:icon="@drawable/ic_shortcut_pro" android:shortcutShortLabel="@string/mode_pro">
+        <intent android:action="com.bettercam.app.PRO" android:targetPackage="com.bettercam.app" android:targetClass="com.bettercam.app.MainActivity" />
+    </shortcut>
+</shortcuts>

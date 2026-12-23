@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Used when the build knows where its updates come from, see bettercam.updateRepo in gradle.properties. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+
+    <application android:networkSecurityConfig="@xml/network">
+        <receiver android:name="com.bettercam.app.update.InstallReceiver" android:exported="false" />
+    </application>
+</manifest>
